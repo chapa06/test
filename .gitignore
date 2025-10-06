@@ -1,0 +1,10 @@
+/node_modules
+/dist
+.env
+.vscode/
+.DS_Store
+*.swp
+Thumbs.db
+npm-debug.log*
+yarn-error.log*
+.npm/
