@@ -18,6 +18,9 @@ export class User {
   @Column({ type: 'varchar', unique: true })
   email!: string;
 
+  @Column({ type: 'date', nullable: true }) 
+  dateOfBirth!: Date; 
+
   @Column({ type: 'varchar', select: false })
   passwordHash!: string;
 
